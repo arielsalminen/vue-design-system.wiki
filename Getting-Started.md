@@ -75,6 +75,8 @@ Vue.use(system)
 
 All your components, patterns, and templates should now be automatically imported and available for usage the same way as they work inside the Design System.
 
+To see a simplified demo project that does all this, [see a repository I’ve created](https://github.com/viljamis/vue-design-system-example).
+
 For more advanced needs, you can configure the way Webpack builds the library by editing [build-system.js](https://github.com/viljamis/vue-design-system/blob/master/build/build-system.js), [webpack.system.conf.js](https://github.com/viljamis/vue-design-system/blob/master/build/webpack.system.conf.js) and system config in [config/index.js](https://github.com/viljamis/vue-design-system/blob/master/config/index.js).
 
 ## Build Design System’s playground for production
