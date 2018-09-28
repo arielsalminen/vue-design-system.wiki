@@ -1,6 +1,6 @@
 System’s components are documented based on the comments in your source code and readme files that live inside `/docs/`. Each `Element`, `Pattern` and `Template` can also include a custom block called `<docs/>`, which is used to provide an example of the markup. Like this:
 
-````html
+````vue
 <docs>
   ```jsx
   <wrapper>I’m an example that will be shown in docs.</wrapper>
@@ -10,7 +10,7 @@ System’s components are documented based on the comments in your source code a
 
 In addition, you can include JSDoc style comment blocks inside your `<script/>` which will be shown in the documentation. An example:
 
-````html
+````vue
 <script>
   /**
    * A wrapper element is used to wrap elements and patterns.
@@ -34,7 +34,7 @@ In addition, you can include JSDoc style comment blocks inside your `<script/>` 
 
 Finally, the wrapper `Element` with all the documentation added:
 
-````html
+````vue
 <template>
   <component :is="type" class="wrapper">
     <slot/>
