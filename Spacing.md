@@ -10,20 +10,20 @@ You simply use these via Sass Mixins, like so:
 ```scss
 // Stack space
 .heading {
-  @include stack-space($space-large);
+  @include stack-space($space-l);
 }
 // Inset space
 .container {
-  @include inset-space($space-x-large);
+  @include inset-space($space-xl);
 }
 // Inline space
 .pill {
-  @include inline-space($space-small);
+  @include inline-space($space-s);
 }
 // You can also combine inset/inset-squish and inline/stack space
 .button {
-  @include inset-squish-space($space-large);
-  @include inline-space($space-small);
+  @include inset-squish-space($space-l);
+  @include inline-space($space-s);
 }
 ```
 
