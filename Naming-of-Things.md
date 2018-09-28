@@ -1,7 +1,6 @@
 We use the **names** to communicate about `Tokens`, `Elements`, `Patterns` and `Templates`. Hence, they must be short, meaningful and pronounceable. Each name must be:
 
 * **Verb Rather Than Noun:** To understand the purpose, focus on what it does rather than what you think it is. This helps us broaden potential use cases as well as define its purpose more accurately.
-* **Multiword:** Names should be most of the time multi-word, except for root App component: This prevents conflicts with [existing and future HTML elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element), since all HTML elements are a single word.
 * **Meaningful:** Not over specific, not overly abstract.
 * **Short:** Maximum of 2 or 3 words.
 * **Pronounceable:** We want to be able talk about them.
@@ -19,30 +18,30 @@ We use the **names** to communicate about `Tokens`, `Elements`, `Patterns` and `
 There are a few rules around prefixing things, that you’ll want to follow to keep the system consistent:
 
 * **Tokens:** Token names always start with a category name and a hyphen. For example `color-` or `space-`. If you have subcategories, include them in the naming as well and separate with hyphen, Example: `color-primary-` or `color-secondary-`.
-* **Element, Pattern & Templates:** Names don’t have a prefix, but *should be* multiword or otherwise compatible with existing and future HTML elements.
+* **Element, Pattern & Templates:** Names don’t have a prefix, but *should be* compatible with existing and future HTML elements.
 
 ## Naming Sizes
 
 Vue Design System uses the following convention:
 
-* **Default:** The default unit is always called `base`.
-* **Smaller than default:** When you want to define a size that is smaller than `base` it should be named either `small`, `x-small`, `xx-small` and so on.
-* **Larger than default:** When you want to define a size that is larger than `base` we use `large`, `x-large`, `xx-large` and so on. A concrete example of this looks like:
+* **Default:** The default unit is always called `medium (m)`.
+* **Smaller than default:** When you want to define a size that is smaller than `medium` it should be named either `small (s)`, `x-small (xs)`, `xx-small (xxs)` and so on.
+* **Larger than default:** When you want to define a size that is larger than `medium` we use `large (l)`, `x-large (xl)`, `xx-large (xxl)` and so on. A concrete example of this looks like:
 
 ```
-font_size_xx_large:
+size_xxl:
   value: "64px"
-font_size_x_large:
+size_xl:
   value: "48px"
-font_size_large:
+size_l:
   value: "24px"
-font_size_base:
+size_m:
   value: "16px"
-font_size_small:
+size_s:
   value: "13px"
-font_size_x_small:
+size_xs:
   value: "11px"
-font_size_xx_small:
+size_xxs:
   value: "8px"
 ```
 
