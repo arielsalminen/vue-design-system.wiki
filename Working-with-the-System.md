@@ -109,17 +109,17 @@ After you’ve created the file, it’s time to get yourself familiar with [Vue�
 
 *Looks quite simple, right?*
 
-Now, let’s add a little bit of template markup. It’s a button, so we’ll add a basic html `<button>` and a `<slot/>` inside of it. *Slot* is used to allow a parent `Pattern` to pass DOM elements into a child `Element`.
+Now, let’s add a little bit of template markup. It’s a button, so we’ll add a basic html `<button>` and a `<slot />` inside of it. *Slot* is used to allow a parent `Pattern` to pass DOM elements into a child `Element`.
 
 ```html
 <template>
   <button class="button">
-    <slot/>
+    <slot />
   </button>
 </template>
 ```
 
-Moving further, we can also add default content for the `<slot/>` that will be shown if nothing gets passed:
+Moving further, we can also add default content for the `<slot />` that will be shown if nothing gets passed:
 
 ```html
 <template>
@@ -154,7 +154,7 @@ See below for additional examples about passing `props` to `Elements` and `Patte
 ```html
 <template>
   <a :href="href">
-    <slot/>
+    <slot />
   </a>
 </template>
 
@@ -186,7 +186,7 @@ See below for additional examples about passing `props` to `Elements` and `Patte
 </script>
 ```
 
-As you can see, we’ve also added some basic text content inside our `Element` to override the default `<slot/>` contents. If wanted, we could also use the element as is, with the default *slot* contents shown:
+As you can see, we’ve also added some basic text content inside our `Element` to override the default `<slot />` contents. If wanted, we could also use the element as is, with the default *slot* contents shown:
 
 ```html
 <template>
