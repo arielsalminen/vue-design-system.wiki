@@ -41,17 +41,17 @@ global:
 #
 
 props:
-  space_xx_large:
+  space_xxl:
     value: "128px"
-  space_x_large:
+  space_xl:
     value: "64px"
-  space_large:
+  space_l:
     value: "48px"
-  space_base:
+  space_m:
     value: "24px"
-  space_small:
+  space_s:
     value: "16px"
-  space_x_small:
+  space_xs:
     value: "8px"
 global:
   type: number
@@ -67,7 +67,7 @@ Since tokens are imported globally, you can use them inside any `Element`, `Patt
 ```html
 <style lang="scss" scoped>
   a {
-    font-family: $font-family-primary;
+    font-family: $font-primary;
   }
 </style>
 ```
@@ -85,11 +85,11 @@ Elements are the smallest basic structures of a UI. They can not be broken down 
 
 ### Creating a new `Element`
 
-To create a new element, you will first want to navigate to `/src/elements/` and create a new `.vue` file. Element names don’t have a prefix, but it’s recommended that they are *multiword* or otherwise compatible with existing and future HTML elements *(to learn more, see [Naming of Things](#naming-of-things)).*
+To create a new element, you will first want to navigate to `/src/elements/` and create a new `.vue` file. Element names don’t have a prefix, but it’s recommended to make sure that they are compatible with existing and future HTML elements *(to learn more, see [Naming of Things](#naming-of-things)).*
 
 ### For the sake of simplicity, let’s imagine you’re creating a button:
 
-First, name your file for example `VueButton.vue`.
+First, name your file for example `Button.vue`.
 
 After you’ve created the file, it’s time to get yourself familiar with [Vue’s templates and how they work](https://vuejs.org/v2/guide/single-file-components.html). The basic structure is following:
 
@@ -130,7 +130,7 @@ Moving further, we can also add default content for the `<slot/>` that will be s
 
 <script>
   export default {
-    name: "VueButton",
+    name: "Button",
     status: "prototype",
     release: "1.0.0"
   }
@@ -138,9 +138,9 @@ Moving further, we can also add default content for the `<slot/>` that will be s
 
 <style lang="scss" scoped>
   .button {
-    font-family: $font-family-primary;
-    background: $color-primary-rich-black;
-    color: $color-primary-white;
+    font-family: $font-primary;
+    background: $color-rich-black;
+    color: $color-white;
   }
 </style>
 ```
@@ -160,7 +160,7 @@ See below for additional examples about passing `props` to `Elements` and `Patte
 
 <script>
   export default {
-    name: "VueLink",
+    name: "Link",
     status: "prototype",
     release: "1.0.0",
     props: ["href"],
@@ -172,9 +172,9 @@ See below for additional examples about passing `props` to `Elements` and `Patte
 
 ```html
 <template>
-  <vue-link href="https://viljamis.com/">
+  <Link href="https://viljamis.com/">
     This is a label!
-  </vue-link>
+  </Link>
 </template>
 
 <script>
@@ -190,7 +190,7 @@ As you can see, we’ve also added some basic text content inside our `Element` 
 
 ```html
 <template>
-  <vue-link/>
+  <Link />
 </template>
 ```
 
