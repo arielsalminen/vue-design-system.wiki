@@ -4,6 +4,7 @@ We use the **names** to communicate about `Tokens`, `Elements`, `Patterns` and `
 * **Meaningful:** Not over specific, not overly abstract.
 * **Short:** Maximum of 2 or 3 words.
 * **Pronounceable:** We want to be able talk about them.
+* **Capitalized:** We recommend naming components with a capital letter, so that they are not mistaken for an HTML tag.
 * **Custom element spec compliant:** Don’t use reserved names. Reserved names include:
 
 ```bash
