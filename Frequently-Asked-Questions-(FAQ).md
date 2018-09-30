@@ -118,3 +118,7 @@ For component’s `<docs>` section things work a bit differently. Using `<img sr
 ## Does Vue Design System work with Nuxt.js?
 
 Currently not supported, but it kind of works still. There is a beta demo I’ve created, here: [github.com/viljamis/nuxt-design-system](https://github.com/viljamis/nuxt-design-system).  If you want to help fix a few tiny errors and add the support please get in touch as my own calendar is currently rather full.
+
+## I can’t get Vue Design System working as an NPM dependency?
+
+Please see the official example first: [github.com/viljamis/vue-design-system-example](https://github.com/viljamis/vue-design-system-example). Vue Design System can’t be currently imported to a project using Vue 2.5.17+ due to some breaking changes they’ve introduced, so you need to use 2.5.16 or below for now. This will get hopefully fixed later on.
