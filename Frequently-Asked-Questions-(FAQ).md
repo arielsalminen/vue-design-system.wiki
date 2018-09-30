@@ -114,3 +114,7 @@ Remove `--open` option from [this line in package.json](https://github.com/vilja
 You can put your assets under `src/assets`. It’s ok to create new directories under that directory as well. Since Webpack is used to include all static assets on the Vue app side, you’ll have to define the path like this in order for it to work on both the app and the styleguide: `<img src="@/assets/img/example.jpg" />`.
 
 For component’s `<docs>` section things work a bit differently. Using `<img src="img/example.jpg" />` without `@/assets/` works there. This is because [Styleguidist](https://github.com/vue-styleguidist/vue-styleguidist) handles the assets directory a bit differently.
+
+## Does Vue Design System work with Nuxt.js?
+
+Currently not supported, but it kind of works still. There is a beta demo I’ve created, here: [github.com/viljamis/nuxt-design-system](https://github.com/viljamis/nuxt-design-system).  If you want to help fix a few tiny errors and add the support please get in touch as my own calendar is currently rather full.
