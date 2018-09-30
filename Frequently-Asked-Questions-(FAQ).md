@@ -107,7 +107,7 @@ Once done, you can utilize tokens inside `<template>` like this:
 
 ## How to disable browser from auto opening a new window?
 
-Change the `autoOpenBrowser` [setting in config](https://github.com/viljamis/vue-design-system/blob/master/config/index.js#L69) to `false`.
+Remove `--open` option from [this line in package.json](https://github.com/viljamis/vue-design-system/blob/master/package.json#L24).
 
 ## How do I use static image assets?
 
