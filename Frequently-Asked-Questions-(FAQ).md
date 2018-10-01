@@ -117,8 +117,8 @@ For component’s `<docs>` section things work a bit differently. Using `<img sr
 
 ## Does Vue Design System work with Nuxt.js?
 
-Currently not supported, but it kind of works still. There is a beta demo we’ve created with help from [@daspete](https://github.com/daspete), here: [github.com/viljamis/nuxt-design-system](https://github.com/viljamis/nuxt-design-system).  If you want to help fix a few tiny errors and add the support please get in touch!
+Yes! While we don’t currently have extensive documentation on this, there’s an official example and instructions provided, here: [github.com/viljamis/nuxt-design-system](https://github.com/viljamis/nuxt-design-system).
 
 ## I can’t get Vue Design System working as an NPM dependency?
 
-Please see the official example first: [github.com/viljamis/vue-design-system-example](https://github.com/viljamis/vue-design-system-example). Vue Design System can’t be currently imported to a project using Vue 2.5.17+ due to some breaking changes they’ve introduced, so you need to use 2.5.16 or below for now. This will get hopefully fixed later on.
+Please see the official example first: [github.com/viljamis/vue-design-system-example](https://github.com/viljamis/vue-design-system-example). If you’re getting an error about `export 'default' was not found` you’re probably trying to import the provided UMD module as an ES Module.
