@@ -67,10 +67,10 @@ npm install --save file:/Users/viljamis/code/vue-design-system
 Once the design system module is installed successfully, you can import the system like this for example in your `main.js` file _(remember to replace “vue-design-system” with whatever name you used in your package.json):_
 
 ```js
-import system from 'vue-design-system'
-import 'vue-design-system/dist/system.css'
+import DesignSystem from 'vue-design-system'
+import 'vue-design-system/dist/system/system.css'
 
-Vue.use(system)
+Vue.use(DesignSystem)
 ```
 
 All your components, patterns, and templates should now be automatically imported and available for usage the same way as they work inside the Design System.
