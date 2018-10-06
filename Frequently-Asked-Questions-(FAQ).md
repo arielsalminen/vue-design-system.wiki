@@ -34,7 +34,7 @@ Compared to Atomic Design, this setup doesn’t include molecule/page levels. Th
 
 ## Is this tool only for Vue.js based applications?
 
-Organizations that have more than just Vue.js based applications can benefit from Vue Design System as well. Tokens which store visual design attributes are universal and can be used on any platform. Vue Design System also shows all components in both Vue.js and HTML code which can be consumed on any platform. Additionally, it’s possible to configure Vue Design System to output web components instead of Vue components.
+Organizations that have more than just Vue.js based applications can benefit from Vue Design System as well. Tokens which store visual design attributes are universal and can be used on any platform. Vue Design System also renders all components in basic HTML as well which can be consumed on any platform. Additionally, it’s possible to configure Vue Design System to output web components instead of Vue components.
 
 ## Why aren’t there more components by default?
 
