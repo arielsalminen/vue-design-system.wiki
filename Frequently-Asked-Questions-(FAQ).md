@@ -137,3 +137,7 @@ options: {
 ```
 
 For more detailed instructions, please see: [vue-loader.vuejs.org/guide/css-modules.html](https://vue-loader.vuejs.org/guide/css-modules.html)
+
+## Can I use the components from the system on our static marketing website?
+
+Yes you can. See the official example on GitHub: [github.com/viljamis/vue-design-system-example-website](https://github.com/viljamis/vue-design-system-example-website)
