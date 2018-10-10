@@ -12,7 +12,7 @@ There’s also `styles` directory which includes generic `functions`, `mixins` a
 
 Finally, `test` directory includes unit tests for Vue Design System.
 
-```bash
+```
 ├─ src
 │   ├─ tokens
 │   ├─ elements
