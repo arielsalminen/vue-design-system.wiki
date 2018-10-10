@@ -28,10 +28,13 @@ Finally, `test` directory includes unit tests for Vue Design System.
 │   ├─ main.js
 │   └─ system.js
 ├─ docs
-│   ├─ components
-│   └─ utils
+│   ├─ utils
+│   └─ components
+│       ├─ tokens
+│       └─ status
 ├─ config
 ├─ test
 │   └─ unit
-└─ build
+├─ build
+└─ dist
 ```
