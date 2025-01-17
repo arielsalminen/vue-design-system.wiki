@@ -27,7 +27,7 @@ You simply use these via Sass Mixins, like so:
 }
 ```
 
-These Sass helpers are located in [src/styles/_spacing.scss](https://github.com/viljamis/vue-design-system/blob/master/src/styles/_spacing.scss) if you want to further tweak them.
+These Sass helpers are located in [src/styles/_spacing.scss](https://github.com/arielsalminen/vue-design-system/blob/master/src/styles/_spacing.scss) if you want to further tweak them.
 
 ## Advantages:
 
