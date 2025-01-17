@@ -12,7 +12,7 @@ There’re a few ways to use Vue Design System with your applications:
 Get started by cloning the repo and installing dependencies:
 
 ```bash
-git clone https://github.com/viljamis/vue-design-system.git
+git clone https://github.com/arielsalminen/vue-design-system.git
 cd vue-design-system
 npm install
 ```
@@ -27,14 +27,14 @@ npm start
 
 Once you have the design system up and running the following resources should help you forward:
 
-1. [Example Component](https://github.com/viljamis/vue-design-system/blob/master/src/ExampleComponent.vue)
-2. [Terminology](https://github.com/viljamis/vue-design-system/wiki/terminology)
-3. [Directory Structure](https://github.com/viljamis/vue-design-system/wiki/directory-structure)
-4. [Naming of Things](https://github.com/viljamis/vue-design-system/wiki/naming-of-Things)
-5. [Working With The System](https://github.com/viljamis/vue-design-system/wiki/working-with-the-system)
-6. [Editing Living Documentation](https://github.com/viljamis/vue-design-system/wiki/editing-living-documentation)
-7. [Spacing](https://github.com/viljamis/vue-design-system/wiki/spacing)
-8. [Component Status](https://github.com/viljamis/vue-design-system/wiki/Component-Status)
+1. [Example Component](https://github.com/arielsalminen/vue-design-system/blob/master/src/ExampleComponent.vue)
+2. [Terminology](https://github.com/arielsalminen/vue-design-system/wiki/terminology)
+3. [Directory Structure](https://github.com/arielsalminen/vue-design-system/wiki/directory-structure)
+4. [Naming of Things](https://github.com/arielsalminen/vue-design-system/wiki/naming-of-Things)
+5. [Working With The System](https://github.com/arielsalminen/vue-design-system/wiki/working-with-the-system)
+6. [Editing Living Documentation](https://github.com/arielsalminen/vue-design-system/wiki/editing-living-documentation)
+7. [Spacing](https://github.com/arielsalminen/vue-design-system/wiki/spacing)
+8. [Component Status](https://github.com/arielsalminen/vue-design-system/wiki/Component-Status)
 
 ## Using Vue Design System in an existing project
 
@@ -61,7 +61,7 @@ This command will first re-create your tokens in json and scss formats and then 
 Once finished, you should be able to test locally that everything works by installing the system to another Vue project (you’ll need to change the path to match your own file system):
 
 ```bash
-npm install --save file:/Users/viljamis/code/vue-design-system
+npm install --save file:/Users/arielle/code/vue-design-system
 ```
 
 Once the design system module is installed successfully, you can import the system like this for example in your `main.js` file _(remember to replace “vue-design-system” with whatever name you used in your package.json):_
@@ -75,9 +75,9 @@ Vue.use(DesignSystem)
 
 All your components, patterns, and templates should now be automatically imported and available for usage the same way as they work inside the Design System.
 
-To see a simplified demo project that does all this, [see a repository I’ve created](https://github.com/viljamis/vue-design-system-example).
+To see a simplified demo project that does all this, [see a repository I’ve created](https://github.com/arielsalminen/vue-design-system-example).
 
-For more advanced needs, you can configure the way Webpack builds the library by editing [build-system.js](https://github.com/viljamis/vue-design-system/blob/master/build/build-system.js), [webpack.system.conf.js](https://github.com/viljamis/vue-design-system/blob/master/build/webpack.system.conf.js) and system config in [config/index.js](https://github.com/viljamis/vue-design-system/blob/master/config/index.js).
+For more advanced needs, you can configure the way Webpack builds the library by editing [build-system.js](https://github.com/arielsalminen/vue-design-system/blob/master/build/build-system.js), [webpack.system.conf.js](https://github.com/arielsalminen/vue-design-system/blob/master/build/webpack.system.conf.js) and system config in [config/index.js](https://github.com/arielsalminen/vue-design-system/blob/master/config/index.js).
 
 ## Build Design System’s playground for production
 
