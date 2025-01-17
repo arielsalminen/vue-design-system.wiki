@@ -1,6 +1,6 @@
 A design system can help establish a common vocabulary between everyone in an organization. That’s why I’ve spent a great deal of time coming up with structure and naming for [Vue Design System](https://vueds.com/) that would make sense. To start opening it up, let’s go through each layer in detail and what the terms mean:
 
-![Vue Design System’s Structure](https://viljamis.com/img/blog/2018/vue-design-system/vueds.svg)
+![Vue Design System’s Structure](https://arie.ls/img/blog/2018/vue-design-system/vueds.svg)
 
 * **Principles** are the foundation of the whole system. They form the basis of a good product and help the team with decision making. They are there to guide you and your team when working with the myriad parts of the system and help you do better and more informed decisions.
 * **Design Tokens** are the atoms of the system as [Salesforce](https://www.lightningdesignsystem.com/design-tokens/) describes them. In Vue Design System they are used instead of hard coded values to ensure a better consistency across any platform.
