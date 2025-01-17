@@ -67,4 +67,4 @@ color_red_lighter:
   value: "hsla(7, 83%, 73%, 1)"
 ```
 
-Read also [Terminology section](https://github.com/viljamis/vue-design-system/wiki/Terminology) which is closely tied to “Naming of Things”.
+Read also [Terminology section](https://github.com/arielsalminen/vue-design-system/wiki/Terminology) which is closely tied to “Naming of Things”.
