@@ -76,7 +76,7 @@ Vue Design System uses [Theo](https://github.com/salesforce-ux/theo) to transfor
 
 ### Using a `Token` in JS
 
-* **[See FAQ](https://github.com/viljamis/vue-design-system/wiki/Frequently-Asked-Questions-(FAQ)#i-want-to-use-design-tokens-in-javascript-as-well-is-that-possible)**
+* **[See FAQ](https://github.com/arielsalminen/vue-design-system/wiki/Frequently-Asked-Questions-(FAQ)#i-want-to-use-design-tokens-in-javascript-as-well-is-that-possible)**
 
 
 ## `Elements`
@@ -172,7 +172,7 @@ See below for additional examples about passing `props` to `Elements` and `Patte
 
 ```vue
 <template>
-  <Link href="https://viljamis.com/">
+  <Link href="https://arie.ls/">
     This is a label!
   </Link>
 </template>
@@ -201,7 +201,7 @@ Patterns are UI patterns that fall on the more complex side of the spectrum. Pat
 
 The exact same rules apply to both `Patterns` and `Elements`. From Vue.js’s perspective these are all `Vue Components`, but for the sake of communication between different teams, diciplines and stakeholders we need a set of unified terms and hierarchy for a system.
 
-To better understand the hierarchy and terms used in this project, see [System Hierarchy section](https://github.com/viljamis/vue-design-system/wiki/terminology#hierarchy-visualized).
+To better understand the hierarchy and terms used in this project, see [System Hierarchy section](https://github.com/arielsalminen/vue-design-system/wiki/terminology#hierarchy-visualized).
 
 
 ## `Templates`
